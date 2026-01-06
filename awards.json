@@ -1,0 +1,38 @@
+[
+    {
+        "title": "FBLA Exploring Computer Science Nationals",
+        "rank": "3rd",
+        "desc": "National winner at Future Business Leaders of America competition at the Exploring Computer Science category. I won 3rd place, earning recognition, a medal, and a $200 cash prize!",
+        "tags": ["cs", "ecm", "8th"]
+    },
+    {
+        "title": "MOEMS Lemelson Award",
+        "rank": "",
+        "desc": "Obtained a full 25/25 score on the MOEMS Mathematics competition. I got a cool prize for it.",
+        "tags": ["math", "8th"]
+    },
+    {
+        "title": "NHD States Individual Website",
+        "rank": "1st",
+        "desc": "I won first for a website I created about the American Indian Wars in the National History Day competition. This was my first year, so I was really excited to qualify to nationals!",
+        "tags": ["hst","8th"]
+    },
+    {
+        "title": "WWCTF Community Challenge Winner",
+        "rank": "",
+        "desc": "I won the WorldWideCTF community challenge award for contributing the most in the competition's community challenge. I got a LetsDefend Voucher :)",
+        "tags": ["csec", "cs", "8th"]
+    },
+    {
+        "title": "UALR GenCyber CTF Competition",
+        "rank": "1st",
+        "desc": "Carried our team to first by solving 90% of all the challenges (LOL) in the local CTF competition at UALR's summer camp.",
+        "tags": ["cs", "csec", "8th"]
+    },
+    {
+        "title": "MATHCOUNTS States",
+        "rank": "5th",
+        "desc": "I competed at MATHCOUNTS states, and got 5th place. Although this was a major award that I was proud of, I regret reading a question wrong, ending up 1 point behind going to nats :(",
+        "tags": ["math", "8th"]
+    }
+]
